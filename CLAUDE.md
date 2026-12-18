@@ -2,43 +2,21 @@
 
 ## Who is Vishal Rajpal
 
-Hands-on technology leader, 20+ years across software, data, cloud, and AI engineering. Currently VP of Engineering at Fractal Analytics (Cogentiq), based in Palo Alto, CA. Career spans Morgan Stanley, Accenture, Fractal (twice), McKinsey QuantumBlack, Databricks, and back to Fractal.
+Hands-on technology leader, 20+ years across software, data, cloud, and AI engineering. Co-founder and Chief Architect at Cortiqa Labs (updated December 2026). Career spans Morgan Stanley, Accenture, Fractal (twice), McKinsey QuantumBlack, Databricks, Fractal again, then Cortiqa.
 
-Not a consultant who advises. A leader who is accountable for delivery — strategy through architecture through production. Has led organizations up to 80+ engineers.
+Not a consultant who advises. A leader who is accountable for delivery, strategy through architecture through production. Has led organizations up to 80+ engineers.
 
-## Current Positioning (updated March 2026)
+## Current Positioning (updated December 2026)
 
-Vishal leads **applied AI transformation for Fortune 500 enterprises** across four archetypes:
-
-### 1. Digital & Data Estate Modernization
-- Works with CIOs, CDOs, CAIOs, CTOs to assess and modernize digital, data, and AI estates
-- Designs and builds agentic/multi-agentic interventions to reduce TCO and improve run operations
-- Concrete examples: automated ticket triaging, actionable FinOps, architecture modernization to support the AI continuum
-- Not just strategy — accountable for building and delivering
-
-### 2. Horizontal Engineering Stack Transformation
-- AI infusion across the entire engineering stack: software, data, platform, SRE, SDLC
-- Goes beyond dev tools (Cursor, Claude Code) to enterprise-wide productivity and quality uplift using agentic AI
-- Think: how do you make enterprise software engineering faster, better, cheaper with AI
-
-### 3. Vertical Process Transformation
-- Building AI systems for specific industries and processes
-- Industry verticals: pharma (clinical, commercial), payors (provider management), CPG, BFSI
-- Process automation and transformation, not just tooling
-
-### 4. Platform Product & Horizontal Enablers
-- Agentic platforms, MCP servers, evaluation frameworks, context layers, trust
-- The enabling layer that powers the other three archetypes
-- Proof point: enterprise agentic platform cutting knowledge retrieval from 48hrs to under 15min (50+ users, 7 sources)
-
-## What Changed Recently (last 3 months)
-- Pivoted from pure agentic product engineering (Cogentiq platform) to this broader AI transformation mandate
-- The agentic platform work (48hrs to 15min brief generation, 50+ users, 7 sources) is still a proof point but is now one dimension, not the whole story
-- The four archetypes above are the current framing
-- The arc is: applied research to production to commercialization. He moves things to market, not just builds them.
+- **Title**: Co-founder & Chief Architect, Cortiqa Labs. Do NOT use "CTO" (another co-founder holds that title).
+- **Cortiqa Labs** (cortiqa.ai) helps enterprises become AI-native and is building a platform that speeds up AI transformation of enterprise workloads. The company is in stealth.
+- **Stealth rules**: Do NOT name investors or backers. Do NOT name clients or portfolio companies. Do NOT publish internal methodology names, maturity models, or architecture details. Keep public copy at the level of the cortiqa.ai landing page.
+- **His remit**: owns platform architecture (context layer, agent harness, evals) and works hands-on with engineering and business leaders.
+- **Four focus areas on the home page**: AI-Native Engineering, AI in the Product, AI-Native Operations, Context/Harness/Evals.
 
 ## Key Career Highlights (for site content)
-- **Fractal/Cogentiq (current)**: VP, AI Engineering. Four-archetype AI transformation. Applied research to production to commercialization.
+- **Cortiqa Labs (2026-present)**: Co-founder & Chief Architect.
+- **Fractal (2024-2026)**: VP, AI Engineering. Led platform forward-deployed engineering for Cogentiq (Fractal's agentic AI platform). Proof point: enterprise agentic platform cutting knowledge retrieval from 48hrs to under 15min (50+ users, 7 sources).
 - **Fractal (2023-2024)**: Head of Engineering, North Americas. 80+ engineers. DORA metrics. Azure/Databricks/Glean partnerships.
 - **Databricks (2021-2023)**: Led India's largest Databricks data transformations. Influenced Unity Catalog, Serverless product design.
 - **McKinsey QuantumBlack (2018-2021)**: Principal & Expert. MLOps, data engineering, platform modernization. One of Asia's first end-to-end MLOps platforms.
@@ -51,8 +29,9 @@ Vishal leads **applied AI transformation for Fortune 500 enterprises** across fo
 - FinOps, DORA, MLOps, DataOps
 
 ## Independent Projects (can mention on site)
-- **ECP (Enterprise Context Platform)**: Independent project (separate from Fractal/Cogentiq). Context as the product, semantic contracts, factory model for scaling. Neo4j/PostgreSQL, MCP tools, Decision Trace Graph.
-- **Network Event Prioritizer & Compass**: Solo production web apps demonstrating full-stack AI engineering.
+- **ECP (Enterprise Context Platform)**: Independent project (separate from Cortiqa and Fractal). Context as the product, semantic contracts, factory model for scaling. Neo4j/PostgreSQL, MCP tools, Decision Trace Graph.
+- **ArcEval**: Open-source (MIT) Python eval framework, github.com/vishalrajpal25/arceval. Config-driven layer over MLflow/Langfuse/DeepEval/RAGAS, tiered scorers (rules, golden sets, LLM judges), OTEL traces, pytest plugin, CLI. Not yet on PyPI.
+- **Meetrik (Network Event Prioritizer) & Compass**: Solo production web apps demonstrating full-stack AI engineering.
 
 ## Tone & Style Rules — CRITICAL
 - **No boasting, no sales language.** Confident but humble. Someone sharing what they do, not pitching.
@@ -65,14 +44,7 @@ Vishal leads **applied AI transformation for Fortune 500 enterprises** across fo
 - **The vibe**: A senior engineer-leader who builds things and works with senior stakeholders. Not a brand. A person.
 
 ## Site Update Scope
-This is a Hugo/Jekyll/SSG site. When updating:
-
-1. **Hero/headline**: Should reflect "AI Transformation & Engineering Leadership" not just product/platform engineering
-2. **About section**: Rewrite to reflect the four archetypes. Keep it to 4-5 sentences max. No walls of text.
-3. **Experience section**: Update current role to reflect the pivot. Keep prior roles concise.
-4. **Skills/tech**: Refresh to include MCP, eval frameworks, context layers, FinOps. Drop dated items.
-5. **Projects**: If there's a section, include ECP, Network Event Prioritizer, Compass as independent builds.
-6. **Remove or update**: Any content that positions him purely as an agentic product leader. That's now one of four dimensions.
+Jekyll site on GitHub Pages. Content lives in `index.md`, `work.md`, `_config.yml`, and `_includes/structured-data.html`. Keep the role, description, and structured data consistent across all four. Focus on content; don't redesign.
 
 ## Links
 - Email: vishalrajpal25@gmail.com
@@ -86,3 +58,6 @@ This is a Hugo/Jekyll/SSG site. When updating:
 - Don't add animations or fancy effects
 - Don't make it longer than it needs to be
 - Don't invent or hallucinate achievements, metrics, or project details not listed above
+
+## Resume
+No resume on the site. Do not add a resume link or PDF files back unless asked.

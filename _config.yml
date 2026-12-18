@@ -1,10 +1,10 @@
 # Site settings
 title: "Vishal Rajpal"
-subtitle: "I build and evaluate enterprise AI systems"
+subtitle: "Co-founder & Chief Architect, Cortiqa Labs"
 email: vishalrajpal25@gmail.com
 description: >-
-  Vishal Rajpal - VP, AI Engineering at Fractal Analytics. Applied AI and AI engineering for enterprises.
-  Specializes in data estate modernization, engineering stack transformation, vertical process AI, and platform enablers.
+  Vishal Rajpal - Co-founder and Chief Architect at Cortiqa Labs. Helping enterprises become AI-native.
+  Previously VP, AI Engineering at Fractal Analytics, Databricks, and McKinsey QuantumBlack.
 
 baseurl: ""
 url: "https://vishalrajpal25.github.io"
@@ -25,15 +25,15 @@ social:
     - "https://twitter.com/Virajpal"
 
 # Keywords for SEO
-keywords: "AI engineering, enterprise AI, technology consulting, investment due diligence, cloud architecture, agentic AI, MLOps, digital transformation"
+keywords: "Cortiqa Labs, AI-native transformation, enterprise AI, agentic AI, AI engineering, evals, context layer, platform architecture"
 
 # Author information
 author:
   name: "Vishal Rajpal"
-  title: "VP Engineering"
-  company: "Fractal Analytics"
-  role_detail: "Enterprise AI engineering and transformation"
-  previous: "Databricks, McKinsey QuantumBlack"
+  title: "Co-founder & Chief Architect"
+  company: "Cortiqa Labs"
+  role_detail: "AI-native transformation for enterprises"
+  previous: "Fractal Analytics, Databricks, McKinsey QuantumBlack"
   location: "Palo Alto, CA"
   email: "vishalrajpal25@gmail.com"
   linkedin: "linkedin.com/in/rajpalvishal"

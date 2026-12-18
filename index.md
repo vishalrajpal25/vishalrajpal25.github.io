@@ -1,18 +1,17 @@
 ---
 layout: default
 title: Home
-description: Vishal Rajpal - VP, AI Engineering at Fractal Analytics. Applied AI and AI engineering for enterprises.
-keywords: Vishal Rajpal, applied AI, AI engineering, enterprise AI, agentic AI, VP AI Engineering, Fractal Analytics
+description: Vishal Rajpal - Co-founder and Chief Architect at Cortiqa Labs. Helping enterprises become AI-native.
+keywords: Vishal Rajpal, Cortiqa Labs, co-founder, chief architect, AI-native, enterprise AI, agentic AI, AI engineering, evals
 ---
 
 <section class="hero">
     <div class="container">
         <h1>Vishal Rajpal</h1>
-        <p class="subtitle">Applied AI &amp; Enterprise AI Engineering</p>
+        <p class="subtitle">Co-founder &amp; Chief Architect, Cortiqa Labs</p>
 
         <div class="links">
             <a href="mailto:{{ site.author.email }}" class="link-item"><i class="fas fa-envelope"></i> Email</a>
-            <a href="/Vishal_Rajpal_2026.pdf" target="_blank" class="link-item"><i class="fas fa-file-pdf"></i> Resume</a>
             <a href="https://github.com/vishalrajpal25" target="_blank" rel="noopener" class="link-item"><i class="fab fa-github"></i> GitHub</a>
             <a href="https://linkedin.com/in/rajpalvishal" target="_blank" rel="noopener" class="link-item"><i class="fab fa-linkedin"></i> LinkedIn</a>
             <a href="{{ site.author.substack }}" target="_blank" rel="noopener" class="link-item"><i class="fas fa-rss"></i> Substack</a>
@@ -24,32 +23,32 @@ keywords: Vishal Rajpal, applied AI, AI engineering, enterprise AI, agentic AI, 
 <section class="section-compact" style="padding-top: 1.5rem;">
     <div class="container">
         <p style="font-size: 17px; color: var(--text-secondary); max-width: 580px; margin-bottom: 3rem; line-height: 1.7;">
-            VP, AI Engineering at Fractal Analytics. I work with engineering and business leaders at large enterprises — from early problem framing through to production systems that run.
+            I co-founded Cortiqa Labs to help enterprises become AI-native. We are building the platform that makes that transformation faster. I own the platform architecture and work hands-on with engineering and business leaders, from problem framing to production.
         </p>
 
         <div class="archetypes-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-bottom: 3rem;">
             <div style="border: 1px solid var(--border); padding: 1.5rem; border-radius: 8px;">
                 <div style="font-size: 12px; font-family: var(--font-mono); color: var(--text-tertiary); letter-spacing: 1px; margin-bottom: 0.75rem;">01</div>
-                <h4 style="margin-bottom: 0.5rem;">Data &amp; Estate Modernization</h4>
-                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">Digital and data estate assessment, architecture modernization, TCO reduction. Agentic automation: ticket triaging, FinOps, run operations.</p>
+                <h4 style="margin-bottom: 0.5rem;">AI-Native Engineering</h4>
+                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">Agentic workflows across software, data, platform, and SRE. Org-scale change, not tooling for individual developers.</p>
             </div>
 
             <div style="border: 1px solid var(--border); padding: 1.5rem; border-radius: 8px;">
                 <div style="font-size: 12px; font-family: var(--font-mono); color: var(--text-tertiary); letter-spacing: 1px; margin-bottom: 0.75rem;">02</div>
-                <h4 style="margin-bottom: 0.5rem;">Engineering Stack Transformation</h4>
-                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">Embedding agentic workflows across software, data, platform, and SRE. Org-scale — not just tooling for individual developers.</p>
+                <h4 style="margin-bottom: 0.5rem;">AI in the Product</h4>
+                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">Agents that run inside the products customers use. Built to production standards and measured like any other feature.</p>
             </div>
 
             <div style="border: 1px solid var(--border); padding: 1.5rem; border-radius: 8px;">
                 <div style="font-size: 12px; font-family: var(--font-mono); color: var(--text-tertiary); letter-spacing: 1px; margin-bottom: 0.75rem;">03</div>
-                <h4 style="margin-bottom: 0.5rem;">Industry Process Transformation</h4>
-                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">Purpose-built systems for industry-specific processes. Pharma (clinical, commercial), payors, CPG, financial services.</p>
+                <h4 style="margin-bottom: 0.5rem;">AI-Native Operations</h4>
+                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">Delivery, support, and run operations redesigned around agents. Lower cost, shorter cycle times.</p>
             </div>
 
             <div style="border: 1px solid var(--border); padding: 1.5rem; border-radius: 8px;">
                 <div style="font-size: 12px; font-family: var(--font-mono); color: var(--text-tertiary); letter-spacing: 1px; margin-bottom: 0.75rem;">04</div>
-                <h4 style="margin-bottom: 0.5rem;">Platform Enablers</h4>
-                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">The infrastructure layer: agentic platforms, MCP servers, eval frameworks, context and trust. What makes the other three actually work.</p>
+                <h4 style="margin-bottom: 0.5rem;">Context, Harness, Evals</h4>
+                <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">The layer that makes the other three work. Enterprise context, the agent harness, and evals that decide how much autonomy an agent earns.</p>
             </div>
         </div>
     </div>
@@ -64,12 +63,23 @@ keywords: Vishal Rajpal, applied AI, AI engineering, enterprise AI, agentic AI, 
         <div class="timeline">
             <div class="timeline-item">
                 <div class="timeline-meta">
-                    <span class="timeline-year">2024 &ndash; Present</span>
+                    <span class="timeline-year">2026 &ndash; Present</span>
+                    <span class="timeline-company">Cortiqa Labs</span>
+                </div>
+                <div class="timeline-content">
+                    <h4>Co-founder &amp; Chief Architect</h4>
+                    <p>Building the platform and delivery model for AI-native transformation of enterprise workloads. Own platform architecture: context layer, agent harness, and evals.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-meta">
+                    <span class="timeline-year">2024 &ndash; 2026</span>
                     <span class="timeline-company">Fractal Analytics</span>
                 </div>
                 <div class="timeline-content">
                     <h4>VP, AI Engineering</h4>
-                    <p>Working across Fractal's enterprise client base — from C-suite alignment on strategy to engineering teams shipping production systems.</p>
+                    <p>Led platform forward-deployed engineering for Cogentiq, Fractal's agentic AI platform. One enterprise deployment cut knowledge retrieval from days to under 15 minutes.</p>
                 </div>
             </div>
 
@@ -131,13 +141,28 @@ keywords: Vishal Rajpal, applied AI, AI engineering, enterprise AI, agentic AI, 
             <a href="https://github.com/vishalrajpal25" target="_blank" rel="noopener" style="text-decoration: none; display: block;">
                 <div style="border: 1px solid var(--border); padding: 1.5rem; border-radius: 8px; transition: all 0.2s ease; height: 100%;" class="project-tile">
                     <div style="margin-bottom: 1rem;">
-                        <h4 style="margin: 0 0 0.25rem 0;">ECP — Enterprise Context Platform</h4>
+                        <h4 style="margin: 0 0 0.25rem 0;">ECP: Enterprise Context Platform</h4>
                         <div style="font-size: 12px; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.5px;">Independent Project</div>
                     </div>
                     <p style="color: var(--text-secondary); font-size: 15px; margin-bottom: 0.75rem;">Context as the product. Semantic contracts, factory model for scaling. Neo4j/PostgreSQL, MCP tools, Decision Trace Graph.</p>
                     <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                         <span style="font-size: 12px; color: var(--text-tertiary); background: var(--bg-secondary); padding: 0.25rem 0.5rem; border-radius: 4px;">MCP</span>
                         <span style="font-size: 12px; color: var(--text-tertiary); background: var(--bg-secondary); padding: 0.25rem 0.5rem; border-radius: 4px;">Neo4j</span>
+                        <span style="font-size: 12px; color: var(--text-tertiary); background: var(--bg-secondary); padding: 0.25rem 0.5rem; border-radius: 4px;">Python</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://github.com/vishalrajpal25/arceval" target="_blank" rel="noopener" style="text-decoration: none; display: block;">
+                <div style="border: 1px solid var(--border); padding: 1.5rem; border-radius: 8px; transition: all 0.2s ease; height: 100%;" class="project-tile">
+                    <div style="margin-bottom: 1rem;">
+                        <h4 style="margin: 0 0 0.25rem 0;">ArcEval</h4>
+                        <div style="font-size: 12px; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.5px;">Open Source</div>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 15px; margin-bottom: 0.75rem;">Config-driven eval framework over MLflow, Langfuse, DeepEval, and RAGAS. Tiered scorers: rules, golden sets, LLM judges. OTEL traces, pytest plugin, CLI.</p>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span style="font-size: 12px; color: var(--text-tertiary); background: var(--bg-secondary); padding: 0.25rem 0.5rem; border-radius: 4px;">Evals</span>
+                        <span style="font-size: 12px; color: var(--text-tertiary); background: var(--bg-secondary); padding: 0.25rem 0.5rem; border-radius: 4px;">OTEL</span>
                         <span style="font-size: 12px; color: var(--text-tertiary); background: var(--bg-secondary); padding: 0.25rem 0.5rem; border-radius: 4px;">Python</span>
                     </div>
                 </div>
