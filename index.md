@@ -68,29 +68,29 @@ keywords: Vishal Rajpal, Cortiqa Labs, co-founder, chief architect, AI-native, e
                 </div>
                 <div class="timeline-content">
                     <h4>Co-founder &amp; Chief Architect</h4>
-                    <p>Building the platform and delivery model for AI-native transformation of enterprise workloads. Own platform architecture: context layer, agent harness, and evals.</p>
+                    <p>Founding US team member. Building the platform and delivery model for AI-native transformation of enterprise workloads. Own platform architecture: context layer, agent harness, and evals.</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <div class="timeline-meta">
-                    <span class="timeline-year">2024 &ndash; 2026</span>
+                    <span class="timeline-year">2025 &ndash; 2026</span>
                     <span class="timeline-company">Fractal Analytics</span>
                 </div>
                 <div class="timeline-content">
-                    <h4>VP, AI Engineering</h4>
-                    <p>Led platform forward-deployed engineering for Cogentiq, Fractal's agentic AI platform. One enterprise deployment cut knowledge retrieval from days to under 15 minutes.</p>
+                    <h4>CTO, Cogentiq</h4>
+                    <p>Owned product strategy and engineering for Cogentiq, Fractal's agentic AI platform, including deployments and forward-deployed engineering. Led applied AI transformation for strategic customers in financial services, healthcare, life sciences, tech, and CPG. One deployment cut knowledge retrieval from days to under 15 minutes.</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <div class="timeline-meta">
-                    <span class="timeline-year">2023 &ndash; 2024</span>
+                    <span class="timeline-year">2023 &ndash; 2025</span>
                     <span class="timeline-company">Fractal Analytics</span>
                 </div>
                 <div class="timeline-content">
                     <h4>VP Engineering, North Americas</h4>
-                    <p>Led 80+ engineers. Drove DORA metrics adoption, Azure/Databricks partnerships, and engineering operating model improvement.</p>
+                    <p>Led 80+ engineers delivering for Fortune 500 clients. Measured engineering transformations on productivity, infrastructure, and DORA metrics. Led technical partnerships with Azure and Databricks.</p>
                 </div>
             </div>
 
@@ -100,8 +100,8 @@ keywords: Vishal Rajpal, Cortiqa Labs, co-founder, chief architect, AI-native, e
                     <span class="timeline-company">Databricks</span>
                 </div>
                 <div class="timeline-content">
-                    <h4>Data &amp; AI Solution Architecture Lead</h4>
-                    <p>Large-scale data modernizations on Databricks. Contributed to Unity Catalog, User Federation, and Serverless product design.</p>
+                    <h4>Lead Solutions Architect, Enterprises</h4>
+                    <p>Worked with CTO, CDO, and CIO orgs at large financial institutions and enterprises in India on data and AI strategy. Led Unity Catalog and User Federation adoption for India's first enterprise customer, a regulated bank.</p>
                 </div>
             </div>
 
@@ -111,19 +111,19 @@ keywords: Vishal Rajpal, Cortiqa Labs, co-founder, chief architect, AI-native, e
                     <span class="timeline-company">McKinsey QuantumBlack</span>
                 </div>
                 <div class="timeline-content">
-                    <h4>Principal Engineer &amp; Expert</h4>
-                    <p>MLOps, data engineering, platform modernization across manufacturing, pharma, and financial services.</p>
+                    <h4>Principal Engineer</h4>
+                    <p>Led teams across MLOps, data engineering, data strategy, and platform modernization for manufacturing and pharma clients. Designed and built an end-to-end MLOps platform for a distributed enterprise.</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <div class="timeline-meta">
                     <span class="timeline-year">2005 &ndash; 2018</span>
-                    <span class="timeline-company">Morgan Stanley, Accenture, Fractal</span>
+                    <span class="timeline-company">Fractal, MSCI, Accenture</span>
                 </div>
                 <div class="timeline-content">
-                    <h4>Engineering &amp; Platform Roles</h4>
-                    <p>Morgan Stanley: low-latency pricing engines. Accenture: large-scale delivery. Fractal: incubated the Big Data practice.</p>
+                    <h4>Engineering &amp; Practice Roles</h4>
+                    <p>Fractal: incubated the Big Data practice, then led real-time analytics and big data architecture in global consulting. MSCI: real-time index generation; led engineering for the DM Micro Cap index launch. Accenture: product engineering for energy trading and life insurance.</p>
                 </div>
             </div>
         </div>
